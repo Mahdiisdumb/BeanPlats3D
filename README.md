@@ -1,3 +1,5 @@
+> **© 2026 Mahdi Studios (mahdiisdumb) — View Only / All Rights Reserved.**
+
 # BeanPlats3D
 
 **BeanPlats3D** — a 3D platformer with tragic bean lore and intentionally catastrophic endings.  
